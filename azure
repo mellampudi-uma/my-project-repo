@@ -1,8 +1,6 @@
 Microservices architecture is a design approach where an application is built as a collection of small, independent services, each responsible for a specific business capability.
 🔹 Monolithic Architecture:
 •	Entire application is built as a single unit
-•	Uses a shared database
-•	All modules are tightly coupled
 •	If one module fails, it can impact the entire system
 •	Even a small change requires redeploying the whole application
 •	Scaling is difficult because you scale the whole app
@@ -16,3 +14,6 @@ Microservices architecture is a design approach where an application is built as
 ✅ Key Difference:
 👉 Monolithic = single, tightly coupled system
 👉 Microservices = distributed, loosely coupled services
+💡 Quick Tip (for interviews)
+Use this 1-line formula:
+"Monolith is a single tightly coupled application, whereas microservices break it into independent, loosely coupled services with separate responsibilities and deployments."
